@@ -11,6 +11,7 @@ Athanasios Emmanouilidis is a Senior Software Engineer in the Banking & Fintech 
 🛠️ Tools
 - **betterread**: Chrome extension to optimize website CSS for a better reading experience. [GitHub](https://github.com/athanasiosem/betterread)
 - **bublbobl-rom-extractor**: Recover the MAME bublbobl ROM set from a legitimately-owned Steam build of Bubble Bobble 4 Friends: The Baron's Workshop [GitHub](https://github.com/athanasiosem/bublbobl-rom-extractor)
+- **PulseDuck**: Stereo rhythmic volume shaper in JSFX format for REAPER, with tempo synchronization, audio and MIDI triggering, and optional low-band ducking. [GitHub](https://github.com/athanasiosem/pulseduck)
 
 🔠 Translations
 - **OWASP API Security TOP 10**: Greek language translation for the official OWASP project. [Website](https://owasp.org/API-Security/editions/2019/el-gr/0x00-header/)
