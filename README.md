@@ -2,7 +2,7 @@
 
 ## Athanasios Emmanouilidis
 
-Athanasios is a senior software engineer with 12+ years of experience building web applications, desktop software and REST APIs. He specializes in C# and .NET and currently builds backend services for banking and fintech using .NET 8 and Azure.
+Athanasios is a senior software engineer with 12+ years of experience building web applications, desktop software and REST APIs. He specializes in C# and .NET and currently builds backend services for banking and fintech using .NET and Azure.
 
 At Intelligen, he helped build [SchedulePro Cloud](https://www.intelligen.com/products/schedulepro-cloud-overview/), a web application for scheduling manufacturing operations.
 
