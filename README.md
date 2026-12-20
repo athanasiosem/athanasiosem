@@ -8,7 +8,7 @@ At Intelligen, he helped build [SchedulePro Cloud](https://www.intelligen.com/pr
 
 ## Personal and open-source projects
 
-- **[Chalasmata](https://athanasiosem.itch.io/chalasmata)** — A retro bullet hell shooter with six stages and six bosses. Players score extra points for near misses.
+- **[Chalasmata](https://athanasiosem.itch.io/chalasmata)** — A retro bullet hell shooter with six stages and six bosses.
 - **[PGPkeygenerator.com](https://www.pgpkeygenerator.com)** — A free, open-source tool that generates PGP key pairs in the browser. [Source code](https://github.com/athanasiosem/pgpkeygenerator.com)
 - **[OWASP API Security Top 10 in Greek](https://owasp.org/API-Security/editions/2019/el-gr/0x00-header/)** — Athanasios translated the 2019 edition of OWASP’s guide to API security risks into Greek.
 - **[betterread](https://github.com/athanasiosem/betterread)** — A Chrome and Edge extension that adjusts page styles to make websites easier to read.
